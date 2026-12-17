@@ -6,6 +6,23 @@
 
 <br/>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/yogesh-kumar-280a312b4" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-1e1b4b?style=for-the-badge&logo=linkedin&logoColor=F472B6" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/yogesh000v/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-1e1b4b?style=for-the-badge&logo=instagram&logoColor=F472B6" alt="Instagram" />
+  </a>
+  <a href="https://www.youtube.com/@Yogi000v" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-1e1b4b?style=for-the-badge&logo=youtube&logoColor=F472B6" alt="YouTube" />
+  </a>
+  <a href="mailto:yogesh000v@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1e1b4b?style=for-the-badge&logo=gmail&logoColor=F472B6" alt="Email" />
+  </a>
+</p>
+
+<br/>
+
 ### ⚡ Quick Overview
 - 🎓 **CS Undergrad** focused on web development, software engineering, and data analytics.
 - 🔨 **Currently building:** Practical tools in **Python**, **C#**, and modern web stacks.
