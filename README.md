@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 💫 About Me:<br>### Hi 👋, I'm Yogesh Kumar<br>A curious coder who loves turning ideas into working projects 🚀<br><br>- 🔭 I’m currently working on **small projects in Python & C#**<br>- 👯 I’m looking to collaborate on **beginner-friendly open-source projects**<br>- 🤝 I’m looking for help with **data structures & real-world project building**<br>- 🌱 I’m currently learning **JavaScript, .NET & Power BI**<br>- 💬 Ask me about **C, C++, Python & Canva**<br>- ⚡ Fun fact: **I can turn chai into code... and sometimes into bugs** ☕🐛
+# 💫 About Me:<br>### Hi 👋, I'm Yogesh Kumar<br>A curious coder who loves turning ideas into working projects 🚀<br><br>- 🔭 **Working on: **Small projects in Python and C# to sharpen my skills.<br>- 👯 **Collaborate on:** Beginner-friendly open-source and web projects.<br>- 🤝 **Help with:** Data structures and real-world project building.<br>- 🌱 **Learning:** JavaScript, .NET and Power BI.<br>- 💬 **Ask me about:** HTML, CSS, Python or designing in Canva.<br>- ⚡ **Fun fact:** I can turn chai into code, and sometimes into bugs.
 
 
 ## 🌐 Socials:
