@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,100:dc2626&height=120&section=header&text=Yogesh%20Kumar&fontSize=42&fontColor=ffffff&fontAlignY=52" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:6d28d9,100:ec4899&height=170&section=header&text=Yogesh%20Kumar&fontSize=46&fontColor=ffffff&fontAlignY=38" width="100%" />
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=EF4444&center=true&vCenter=true&width=520&lines=Building+Full-Stack+%26+AI+Web+Apps;Python+%E2%80%A2+C%23+%E2%80%A2+JavaScript+%E2%80%A2+Power+BI;Turning+Chai+Into+Working+Code+%E2%98%95" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=F472B6&center=true&vCenter=true&width=520&lines=Building+Full-Stack+%26+AI+Web+Apps;Python+%E2%80%A2+C%23+%E2%80%A2+JavaScript+%E2%80%A2+Power+BI;Turning+Chai+Into+Working+Code+%E2%98%95" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -19,7 +19,7 @@
 #### **Languages**
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,cs,js,cpp,java&theme=dark" alt="Languages" />
-  <img src="https://img.shields.io/badge/SQL-09090b?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-1e1b4b?style=for-the-badge&logo=mysql&logoColor=F472B6" alt="SQL" />
 </p>
 
 #### **Web & Backend**
@@ -30,20 +30,24 @@
 #### **Data, Tools & Design**
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" alt="Tools" />
-  <img src="https://img.shields.io/badge/Power%20BI-09090b?style=for-the-badge&logo=powerbi&logoColor=F2C811" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Canva-09090b?style=for-the-badge&logo=canva&logoColor=00C4CC" alt="Canva" />
+  <img src="https://img.shields.io/badge/Power%20BI-1e1b4b?style=for-the-badge&logo=powerbi&logoColor=F2C811" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Canva-1e1b4b?style=for-the-badge&logo=canva&logoColor=00C4CC" alt="Canva" />
 </p>
 
 ---
 
 ### 🚀 Featured Work
 - **AI Smart Agriculture Assistant** — Crop & plant disease detection web app powered by Python FastAPI & vision AI.
-- **Employee Management System (EMS)** — Role-based HR dashboard with OTP verification & dark crimson UI.
+- **Employee Management System (EMS)** — Role-based HR dashboard with OTP verification & modern UI.
 - **StayHub** — Full-stack property rental & hospitality platform.
 
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yogesh000v&show_icons=true&theme=dark&bg_color=09090b&title_color=ef4444&icon_color=ef4444&border_color=27272a" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogesh000v&layout=compact&theme=dark&bg_color=09090b&title_color=ef4444&border_color=27272a" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=yogesh000v&show_icons=true&theme=dark&bg_color=0d1117&title_color=ec4899&icon_color=a855f7&text_color=e2e8f0&border_color=312e81" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogesh000v&layout=compact&theme=dark&bg_color=0d1117&title_color=ec4899&text_color=e2e8f0&border_color=312e81" height="160"/>
 </p>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:6d28d9,100:1e1b4b&height=90&section=footer" width="100%" />
