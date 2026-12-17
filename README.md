@@ -80,14 +80,8 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yogesh000v&bg_color=0d1117&color=f472b6&line=a855f7&point=ffffff&area=true&hide_border=true" width="95%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yogesh000v&theme=tokyonight" width="90%" alt="Activity Graph" />
 </p>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yogesh000v&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
-</div>
 
 <br/>
 
